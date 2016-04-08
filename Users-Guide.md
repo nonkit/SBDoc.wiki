@@ -1,4 +1,4 @@
-# SBDoc 1.0b Users Guide
+# SBDoc 0.2b Users Guide
 2016-04-08
 
 This command creates HTML document from Small Basic source file.
@@ -11,7 +11,14 @@ This command creates HTML document from Small Basic source file.
 
 ## Usage
 - Run SBDoc.exe in command prompt as following syntax. Output file dest\index.html will be generated.
-- SBDoc [/S] source /O dest
-- /S : search sub folders
-- source : source folder
-- /O dest : output folder
+- Help will be displayed if there are any syntax error.
+- HTML can be displayed with command "call dest\index.html".
+
+**SBDoc [/S] source /O dest**
+  /S : search sub folders
+  source : source folder
+  /O dest : output folder
+
+![Screen shot of SBDoc help](https://github.com/nonkit/SBDoc/blob/master/img/SBDoc01b.png)
+![Screen shot of SBDoc in command prompt](https://github.com/nonkit/SBDoc/blob/master/img/SBDoc01b2.png)
+![Screen shot of output HTML](https://github.com/nonkit/SBDoc/blob/master/img/SBDoc02out.png)
