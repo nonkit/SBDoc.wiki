@@ -1,5 +1,5 @@
 # SBDoc 0.2b Users Guide
-2016-04-08
+2016-04-09
 
 This command creates HTML document from Small Basic source file.
 ## System Requirement
@@ -7,7 +7,7 @@ This command creates HTML document from Small Basic source file.
 - .NET Framework 4.5 or later
 
 ## Setup
-- Download and unzip SBDoc01.zip
+- Download and unzip [SBDoc02b.zip](https://github.com/nonkit/SBDoc/releases/tag/v0.2b)
 
 ## Usage
 - Run SBDoc.exe in command prompt as following syntax. Output file dest\index.html will be generated.
