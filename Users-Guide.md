@@ -4,8 +4,10 @@ This command creates HTML document from Small Basic source file.
 ## System Requirement
 - Windows XP or later
 - .NET Framework 4.5 or later
+
 ## Setup
 - Download and unzip SBDoc01.zip
+
 ## Usage
 - Run SBDoc.exe in command prompt
 - SBDoc [/S] source /O dest
