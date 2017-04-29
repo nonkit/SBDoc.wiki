@@ -6,4 +6,5 @@
 * [Basic writing and formatting sytax](https://help.github.com/articles/basic-writing-and-formatting-syntax/) - about Markdown
 
 # OTHER RESOURCES
-* [ProgramDB](https://github.com/nonkit/ProgramDB) - related project
+* [Program Database](https://github.com/nonkit/ProgramDB) - related project
+* [Small Wiki Pad](https://github.com/nonkit/SmallWikiPad) - related project
