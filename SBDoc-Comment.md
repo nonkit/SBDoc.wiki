@@ -1,5 +1,5 @@
 # SBDoc Comment Specification
-Version 0.4b
+Version 0.5.01b (DRAFT)
 
 [SBDoc](https://github.com/nonkit/SBDoc) is a project for a tool to generate document from Small Basic source code, like JSDoc or CppDoc.  SBDoc will parse keywords in comments in Small Basic source.  Some of keywords are used in Program Database (this project).
 ## Keywords
@@ -19,20 +19,25 @@ Document comments start with three single quotes.
 
 ## Sample Comments
 ```
-''' Program Database
-''' Version 0.5b
-''' Copyright © 2014-2015 Nonki Takahashi.  The MIT License.
-''' Repository https://programdbsb.codeplex.com
-''' Program ID HMK932
-''' Last update 2015-12-14
+'--
+' Program Database
+' Version 0.5b
+' Copyright © 2014-2015 Nonki Takahashi.  The MIT License.
+' Repository https://programdbsb.codeplex.com
+' Program ID HMK932
+' Last update 2015-12-14
+
 Sub Compare
-  ''' param text1, text2
-  ''' return eq = "True" if text1 = text2
+  '--
+  ' param text1, text2
+  ' return eq = "True" if text1 = text2
 EndSub
+
 Sub UnselectLine
-  ''' param lOp - left operation "", "AND" or "OR"
-  ''' param i - index of line array
-  ''' return line[i](i) - "" if unselected
+  '--
+  ' param lOp - left operation "", "AND" or "OR"
+  ' param i - index of line array
+  ' return line[i](i) - "" if unselected
 EndSub
 ```
 
