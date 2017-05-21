@@ -1,5 +1,5 @@
 # SBDoc Comment Specification
-Version 0.5.02b
+Version 0.5.03b
 
 [SBDoc](https://github.com/nonkit/SBDoc) is a project for a tool to generate document from Small Basic source code, like JSDoc or CppDoc.  SBDoc will parse keywords in comments in Small Basic source.  Some of keywords are used in Program Database (this project).
 ## Keywords
@@ -53,14 +53,11 @@ ___
 
 ## Main
 ### Calls
-* Compare()
-* UnselectLine()
-## Subroutines Summary
 | **subroutine** | **description** |
 | --- | --- |
 | Compare() | Compare numbers or texts |
 | UnselectLine() | Unselect line |
-## Subroutines Detail
+## Subroutines
 ![](IntellisenseSubroutine.png)
 
 ### Compare()
