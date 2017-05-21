@@ -1,5 +1,5 @@
 # SBDoc Comment Specification
-Version 0.5.04
+Version 0.5.05
 
 [SBDoc](https://github.com/nonkit/SBDoc) is a project for a tool to generate document from Small Basic source code, like JSDoc or CppDoc.  SBDoc will parse keywords in comments in Small Basic source.  Some of keywords are used in [Program Database](https://github.com/nonkit/ProgramDB).
 ## Keywords
@@ -44,6 +44,7 @@ See more [details](https://gallery.technet.microsoft.com/Small-Basic-Promotion-e
 ## Sample Output
 ___
 # .\ProgramDB.sb
+## Program Information
 <table>
   <tr><td><b>Title</b></td><td>Program Database</td></tr>
   <tr><td><b>Version</b></td><td>0.7b</td></tr>
@@ -53,13 +54,12 @@ ___
   <tr><td><b>Last update</b></td><td>2017-05-21</td></tr>
 </table>
 
-## Main
-### Calls
+## Subroutines
 | **subroutine** | **description** |
 | --- | --- |
-| Compare() | Compare numbers or texts |
-| UnselectLine() | Unselect line |
-## Subroutines
+| [Compare()](#compare) | Compare numbers or texts |
+| [UnselectLine()](#unselectline) | Unselect line |
+
 ![](IntellisenseSubroutine.png)
 
 ### Compare()
