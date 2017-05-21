@@ -1,5 +1,5 @@
 # SBDoc Comment Specification
-Version 0.5.01b (DRAFT)
+Version 0.5.02b
 
 [SBDoc](https://github.com/nonkit/SBDoc) is a project for a tool to generate document from Small Basic source code, like JSDoc or CppDoc.  SBDoc will parse keywords in comments in Small Basic source.  Some of keywords are used in Program Database (this project).
 ## Keywords
@@ -14,44 +14,41 @@ These keywords are case insensitive.
 **param**<br>
 **return**
 
-## Document Comment
-Document comments start with three single quotes.
-
 ## Sample Comments
 ```
-'--
 ' Program Database
-' Version 0.5b
-' Copyright © 2014-2015 Nonki Takahashi.  The MIT License.
-' Repository https://programdbsb.codeplex.com
-' Program ID HMK932
-' Last update 2015-12-14
+' Version 0.7b
+' Copyright © 2014-2017 Nonki Takahashi.  The MIT License.
+' Repository https://github.com/nonkit/ProgramDB
+' Program ID HMK932-2
+' Last update 2017-05-20
 
 Sub Compare
-  '--
+  ' Compare numbers or texts
   ' param text1, text2
   ' return eq = "True" if text1 = text2
 EndSub
 
 Sub UnselectLine
-  '--
+  ' Unselect line
   ' param lOp - left operation "", "AND" or "OR"
   ' param i - index of line array
   ' return line[i](i) - "" if unselected
 EndSub
 ```
+## Credits
+Telephone icon Copyright © 2008-2015 Microsoft Corporation.  All rights reserved.
 
 ## Sample Output
-
----
-
+___
 # .\ProgramDB.sb
 <table>
-  <tr><td><b>Version</b></td><td>0.5b</td></tr>
-  <tr><td><b>Copyright</b></td><td>© 2014-2015 Nonki Takahashi.  The MIT License.</td></tr>
-  <tr><td><b>Repository</b></td><td><a href="https://programdbsb.codeplex.com">https://programdbsb.codeplex.com</a></td></tr>
-  <tr><td><b>Program ID</b></td><td><a href="http://smallbasic.com/program/?HMK932-1">HMK932-1</a></td></tr>
-  <tr><td><b>Last update</b></td><td>2015-12-14</td></tr>
+  <tr><td><b>Title</b></td><td>Program Database</td></tr>
+  <tr><td><b>Version</b></td><td>0.7b</td></tr>
+  <tr><td><b>Copyright</b></td><td>© 2014-2017 Nonki Takahashi.  The MIT License.</td></tr>
+  <tr><td><b>Repository</b></td><td><a href="https://github.com/nonkit/ProgramDB">https://github.com/nonkit/ProgramDB</a></td></tr>
+  <tr><td><b>Program ID</b></td><td><a href="http://smallbasic.com/program/?HMK932-2">HMK932-2</a></td></tr>
+  <tr><td><b>Last update</b></td><td>2017-05-21</td></tr>
 </table>
 
 ## Main
@@ -61,11 +58,13 @@ EndSub
 ## Subroutines Summary
 | **subroutine** | **description** |
 | --- | --- |
-| Compare() | |
-| UnselectLine() | |
+| Compare() | Compare numbers or texts |
+| UnselectLine() | Unselect line |
 ## Subroutines Detail
+![](IntellisenseSubroutine.png)
+
 ### Compare()
-(description for Compare)
+Compare numbers or texts
 <dl>
   <dt>Parameters</dt>
   <dd><b>text1</b><br>(description)</dd>
@@ -75,10 +74,12 @@ EndSub
   <dd><b>eq</b><br>"True" if text1 = text2</dd>
 </dl>
 
----
+___
+
+![](IntellisenseSubroutine.png)
 
 ### UnselectLine()
-(description for UnselectLine)
+Unselect line
 <dl>
   <dt>Parameters</dt>
   <dd><b>lOp</b><br>left operation "", "AND" or "OR"</dd>
@@ -88,4 +89,4 @@ EndSub
   <dd><b>line[i]</b><br>"" if unselected</dd>
 </dl>
 
----
+___
