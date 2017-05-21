@@ -7,4 +7,3 @@ SBDoc is a program to generate document HTML file from Small Basic source file.
 
 ## See Also
 * [ProgramDB](https://github.com/nonkit/ProgramDB)
-* [SBDoc Comment](SBDoc-Comment)
