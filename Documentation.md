@@ -2,7 +2,7 @@
 * [Users Guide](https://github.com/nonkit/SBDoc/wiki/Users-Guide)
 
 # FOR DEVELOPMENT
-* [SBDoc Comment](SBDoc-Comment)
+* [SBDoc Comment Specification](SBDoc-Comment-Specification)
 * [Basic writing and formatting sytax](https://help.github.com/articles/basic-writing-and-formatting-syntax/) - about Markdown
 
 # OTHER RESOURCES
