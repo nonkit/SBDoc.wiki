@@ -1,7 +1,7 @@
 # SBDoc Comment Specification
-Version 0.5.03b
+Version 0.5.04
 
-[SBDoc](https://github.com/nonkit/SBDoc) is a project for a tool to generate document from Small Basic source code, like JSDoc or CppDoc.  SBDoc will parse keywords in comments in Small Basic source.  Some of keywords are used in Program Database (this project).
+[SBDoc](https://github.com/nonkit/SBDoc) is a project for a tool to generate document from Small Basic source code, like JSDoc or CppDoc.  SBDoc will parse keywords in comments in Small Basic source.  Some of keywords are used in [Program Database](https://github.com/nonkit/ProgramDB).
 ## Keywords
 These keywords are case insensitive.
 
@@ -37,7 +37,9 @@ Sub UnselectLine
 EndSub
 ```
 ## Credits
-Telephone icon Copyright © 2008-2015 Microsoft Corporation.  All rights reserved.
+IntellisenseSubroutine.png (telephone icon)<br>
+Copyright © 2008-2015 Microsoft Corporation.  All rights reserved.<br>
+See more [details](https://gallery.technet.microsoft.com/Small-Basic-Promotion-e663f553). 
 
 ## Sample Output
 ___
